@@ -17,10 +17,11 @@ multi_ec2.yaml
 .vagrant
 .tags*
 *.retry
-.vscode/*
 .cache
 .tox/
 .coverage
 *.egg-info
 .eggs
 cover/
+config.bat
+node_modules
