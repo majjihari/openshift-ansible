@@ -17,7 +17,6 @@ multi_ec2.yaml
 .vagrant
 .tags*
 *.retry
-.vscode/*
 .cache
 .tox/
 .coverage
@@ -34,3 +33,5 @@ test/libvirt/terraform/.terraform
 *.tfstate
 *.tfstate.backup
 test/libvirt/inventory.txt
+config.bat
+node_modules
